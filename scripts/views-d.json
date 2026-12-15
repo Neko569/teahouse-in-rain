@@ -1,0 +1,5 @@
+[
+  { "name": "40-final-hero", "wait": 1500 },
+  { "name": "41-final-court", "pos": [9.0, 7.6, 12.2], "target": [-1.2, 1.5, -1.0], "wait": 900 },
+  { "name": "42-final-street", "pos": [12.6, 5.8, 12.2], "target": [5.0, 1.9, 3.4], "wait": 900 }
+]
